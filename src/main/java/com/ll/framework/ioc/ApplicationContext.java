@@ -1,8 +1,14 @@
 package com.ll.framework.ioc;
 
-public class ApplicationContext {
-    public ApplicationContext(String basePackage) {
+import java.util.HashMap;
+import java.util.Map;
 
+public class ApplicationContext {
+    private final String basePackage;
+    private final Map<String, Object> beans = new HashMap<>();
+
+    public ApplicationContext(String basePackage) {
+        this.basePackage = basePackage;
     }
 
     public void init() {
